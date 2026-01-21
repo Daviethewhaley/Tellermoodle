@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #count{
+            font-size: 50px;
+            text-align: center;
+ 
+        }
+        #button{
+            margin-left: 48vw
+        }
+    </style>
+</head>
+<body> 
+    
+    <div id="count">1</div>
+    <div id=button>
+    <button onclick="increasenum()">+</button>
+    <button onclick="decreasenum()">-</button>
+    </div>
+    <script>
+        var outputDiv = document.getElementById('count');
+        var numToShow = 0;
+
+        function increasenum(){
+            numToShow = Number(numToShow) + 1;
+            outputDiv.innerHTML = numToShow;
+        }
+
+        function decreasenum(){
+            numToShow = Number(numToShow) - 1;
+            outputDiv.innerHTML = numToShow;
+        }
+    </script>
+</body>
+</html>
